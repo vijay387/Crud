@@ -1,0 +1,28 @@
+/* Make the background image cover the entire screen */
+
+
+/* Container styling to enhance contrast */
+.container {
+   /* Optional overlay for better text visibility */
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+/* List styling */
+.employee-list {
+  list-style: none;
+  padding: 0;
+}
+
+.employee-item {
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.8);
+  margin: 10px 0;
+  border-radius: 8px;
+  color: #000;
+}
+
+h1 {
+  text-align: center;
+}
