@@ -1,0 +1,16 @@
+<p>home works!</p>
+
+<h2>Student List</h2>
+
+<!-- Show loading message -->
+<div *ngIf="students.length === 0">
+  Loading students...
+</div>
+
+<!-- Show student list -->
+<ul *ngIf="students.length > 0">
+  <li *ngFor="let student of students">
+    {{ student.studentId }} <!-- Adjust field name based on your API -->
+    {{ student.name}}
+  </li>
+</ul>
